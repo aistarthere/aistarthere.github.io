@@ -1,40 +1,40 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "items": [
     {
-      "date": "2026-11-23",
-      "title": "Meta's Muse personal agent launches in the UK",
-      "summary": "Muse, Meta's personal AI agent, is now available to anyone aged 18 and over in the UK on iOS, Android, muse.ai and WhatsApp. You tell it a job, like chasing a refund or sorting the school calendar, and it can work across apps you connect, with UK partners such as Marks & Spencer, Currys, Trainline, Sainsbury's and easyJet. Meta says it is free for most of what people need, with optional paid plans for more usage, and it asks for your go-ahead before sending an email or making a purchase.",
-      "whyItMatters": "Agents that do jobs for you are spreading across Europe's neighbours, but the post names the UK only, not Ireland. If you try any agent, check which apps you connect and keep approvals on for anything that spends money or sends messages.",
-      "source": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+      "date": "2026-12-01",
+      "title": "Amazon releases Ergo, a free-to-download AI model",
+      "summary": "Amazon introduced Ergo, an AI model built for coding and for agents that carry out multi-step work. Amazon released it as open weights, which means anyone can download it and run it on their own computer or servers; the licence is free of charge and allows commercial use if you follow Amazon's acceptable use policy. On Amazon Bedrock it costs $1 per million input tokens and $3 per million output tokens, and Amazon says it works with coding tools such as Claude Code, Codex, OpenCode and Kiro.",
+      "whyItMatters": "Another big tech company now gives away a capable model for free download, so there are more low-cost choices behind the AI apps you use. It is aimed at developers, not a chat app you can open today.",
+      "source": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
-      "date": "2026-11-23",
-      "title": "ChatGPT's Chat tab gets GPT-6.2 for paid plans",
-      "summary": "OpenAI is rolling out a version of GPT-6.2 tuned for everyday conversation in the ChatGPT Chat tab for Plus, Pro, Business and Enterprise users. OpenAI says it is better at following detailed instructions, finding information online and answering questions about images you share, and it can offer to tell you when a price drops. The models behind Work and Codex are not changing in this update.",
-      "whyItMatters": "If you pay for ChatGPT, your normal chats should handle comparisons and photo questions better. The release note does not list the Free or Go plans.",
+      "date": "2026-12-01",
+      "title": "Android's December update brings Gemini to Android Auto and a video maker to Google Photos",
+      "summary": "Google's December Android Drop adds seven features. With Gemini on Android Auto you can ask by voice to check your inbox, summarise long emails and move calendar events while you drive, in countries where Android Auto and Gemini are supported. Google Photos gets a video maker, available globally: describe the video you want, pick your clips and a template, and it edits them together in time with the music.",
+      "whyItMatters": "These are everyday AI features already on many phones, with nothing new to install. The Photos video maker is a simple, free way to see what AI can do for you.",
+      "source": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "ChatGPT can now find live events and cinema showtimes (US)",
+      "summary": "OpenAI added live event search to ChatGPT on 30 November: ask about concerts, sports, comedy or theatre in a city or venue, then follow a link to buy tickets on the ticket seller's website. On 1 December it added movie and showtime search, with tickets bought on Fandango. Both are rolling out gradually in the United States only, and ChatGPT does not buy tickets or reserve seats itself.",
+      "whyItMatters": "It shows chat assistants turning into planning tools for nights out. These features are US-only for now, so do not expect them in Ireland yet.",
       "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
-      "date": "2026-11-19",
-      "title": "Gemini for Mac can now use your computer for you (US, paid plans)",
-      "summary": "Google added Computer use to the Gemini app for Mac. Gemini can click, type and fill in forms across desktop apps and websites in its own separate window, so you can watch, stop it with one click, or keep using your screen. You choose which apps it can use, and it pauses for logins or payments. It is rolling out in English for Google AI Plus, Pro and Ultra subscribers in the US.",
-      "whyItMatters": "It shows where AI assistants are heading: from answering to doing the clicking for you. It is not free and not yet outside the US.",
-      "source": "https://gemini.google/release-notes/"
+      "date": "2026-11-30",
+      "title": "Google adds a setting to stop your Search history training its AI",
+      "summary": "Google is adding a new setting to Search Services History. You can keep your history switched on but opt out of having your future activity in Google Search, Maps and Shopping used to train Google's generative AI models. Google says the setting is rolling out globally over the coming months, and you manage it from your Search Services History page.",
+      "whyItMatters": "You get more say over how your searches are used, without losing your history. When it reaches your account, it is worth a two-minute check of your settings.",
+      "source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
     },
     {
-      "date": "2026-11-18",
-      "title": "Google releases Gemini 4 Neon",
-      "summary": "Google introduced Gemini 4 Neon, a model that sits between Gemini 4 Hydrogen (fast everyday help) and Gemini 4 Carbon (the hardest projects). Google says it writes clearly, reads spreadsheets, PDFs and photos more precisely, and that Tasks in Gemini can now run on it. In the Gemini app it is for Google AI Pro and Ultra subscribers, picked from the model drop-down; developers pay $3 per million input tokens and $15 per million output tokens.",
-      "whyItMatters": "If you pay for Gemini, you now have a faster middle option for reports and research. The post does not list it for free users.",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "ChatGPT Live Dictation rolls out to every plan",
-      "summary": "OpenAI made dictation in ChatGPT faster: with Live Dictation your speech turns into text as you talk, instead of waiting for it to transcribe at the end. You can tap the waveform to show or hide the text as you go, and the old 10-minute recording limit is gone. It is rolling out globally to all ChatGPT plans on iOS, Android, web and the desktop app.",
-      "whyItMatters": "Talking is often easier than typing a long request. This works on the Free plan too, so you can ramble out what you need and let ChatGPT tidy it up.",
-      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      "date": "2026-11-30",
+      "title": "OpenAI calls for limits on how smart AI should get",
+      "summary": "In a post signed by Sam Altman and Greg Brockman, OpenAI said people must stay in control of the future. It proposed that there should be evolving limits on how far superintelligent AI can exceed people, and that moving past each capability level should require showing that enough safeguards are in place. OpenAI said it paused training of its most capable models in September to do safety work, and that it will publish a measure of its progress over time.",
+      "whyItMatters": "It is a proposal, not a law or a product change, but it shows the big labs are now debating in public how far AI should go and who decides.",
+      "source": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
     }
   ]
 }
