@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "howToUpdate": "Add a row when a lab publishes a release post. Only use the lab's own page as the source. If a date is not on that page, write 'Date not published'. If an access detail is not on that page, say what the page does and does not state. Do not guess.",
   "models": [
+    {
+      "company": "Amazon",
+      "model": "Amazon Ergo",
+      "released": "2026-12-01",
+      "goodFor": "Fast, low-cost coding and agent work; Amazon's first open-weights model",
+      "free": "Open weights, free-of-charge licence (commercial use allowed under Amazon's acceptable use policy). On Amazon Bedrock it is paid at $1/$3 per million input/output tokens; no free consumer chat app is stated",
+      "source": "https://www.aboutamazon.com/amazon-ergo"
+    },
     {
       "company": "Google",
       "model": "Gemini 4 Neon",
@@ -58,7 +66,7 @@
       "model": "Hy4 flash",
       "released": "2026-11-16",
       "goodFor": "Low-cost everyday work: research, documents, slide decks, simple web pages and computer use",
-      "free": "Yes, free on WorkBuddy until 30 Nov 2026; also in Yuanbao, WeCom, QQ, ima and Marvis. API on Tencent Cloud TokenHub about $0.07/$0.28 per million input/output tokens (50% off until 30 Nov)",
+      "free": "The free WorkBuddy offer and 50% API discount ran until 30 Nov 2026 and have ended; the page does not say what WorkBuddy costs now. Also in Yuanbao, WeCom, QQ, ima and Marvis. API on Tencent Cloud TokenHub about $0.07/$0.28 per million input/output tokens",
       "source": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/"
     },
     {
@@ -74,7 +82,7 @@
       "model": "Gemini 4 Carbon",
       "released": "2026-11-10",
       "goodFor": "Google's strongest model for hard coding, long research and cybersecurity work",
-      "free": "No. Paid Gemini API, and Google AI Ultra subscribers in the Gemini app, AI Mode in Search, and Antigravity",
+      "free": "No. Paid Gemini API (introductory price ended 30 Nov 2026; now $4/$20 per million input/output tokens), and Google AI Ultra subscribers in the Gemini app, AI Mode in Search, and Antigravity",
       "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
     },
     {
@@ -154,7 +162,7 @@
       "model": "Gemini 4 Argon",
       "released": "2026-09-30",
       "goodFor": "Complex software engineering, legal/finance work, cyber defence",
-      "free": "No. Paid Gemini API, and Google AI Pro/Ultra in the Gemini app and AI Mode in Search (Ultra also in Antigravity); not on the free tier",
+      "free": "No. Paid Gemini API (introductory price ended 30 Nov 2026; now $4/$20 per million input/output tokens), and Google AI Pro/Ultra in the Gemini app and AI Mode in Search (Ultra also in Antigravity); not on the free tier",
       "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
       "source2": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
     },
@@ -183,7 +191,7 @@
       "source": "https://research.meta.ai/blog/muse-spark-open"
     },
     {
-      "company": "xAI",
+      "company": "SpaceX Super Intelligence (x.ai)",
       "model": "Grok 4.7",
       "released": "2026-09-21",
       "goodFor": "Coding and knowledge work",
