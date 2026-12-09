@@ -5,7 +5,7 @@
 - Every model row and news item cites the AI lab's or vendor's own page; follow those links before quoting a detail.
 - If a date or access detail was not on the lab's page when checked, the row says so; do not fill it in by guessing.
 - Content is researched with AI assistance and is not affiliated with any AI company.
-- Last updated 2026-12-02. Newest models listed: Amazon Ergo (Amazon, 2026-12-01), Gemini 4 Neon (Google, 2026-11-18), GPT-6.2 Astra (OpenAI, 2026-11-17).
+- Last updated 2026-12-09. Newest models listed: Nano Banana 3 (Google, 2026-12-08), MAI Transcribe 2.5 (Microsoft, 2026-12-03), Gemini 4 Live (Google, 2026-12-02).
 
 ## Main page
 

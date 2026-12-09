@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "howToUpdate": "Add a row when a lab publishes a release post. Only use the lab's own page as the source. If a date is not on that page, write 'Date not published'. If an access detail is not on that page, say what the page does and does not state. Do not guess.",
   "models": [
+    {
+      "company": "Google",
+      "model": "Nano Banana 3",
+      "released": "2026-12-08",
+      "goodFor": "Creating and editing images: change one object without touching the rest, split images into layers, transparent backgrounds, consistent characters",
+      "free": "Yes: rolling out globally to everyone in the Gemini app, Google Search and Gemini Notebook. Google AI Pro, Ultra and AI Pro for Education subscribers also get it in Google Pics and in Docs, Slides and Drive. Developers need the paid Gemini API tier (or a Pro/Ultra subscription in Google AI Studio); prices are not listed on the page",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "company": "Microsoft",
+      "model": "MAI Transcribe 2.5",
+      "released": "2026-12-03",
+      "goodFor": "Turning speech into text (65 languages), including noisy calls and meetings with several speakers",
+      "free": "No free access stated. Paid at $0.10 per hour of audio, through Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel (aimed at developers, not a chat app)",
+      "source": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    },
+    {
+      "company": "Google",
+      "model": "Gemini 4 Live",
+      "released": "2026-12-02",
+      "goodFor": "Faster, more natural voice conversations with Gemini (talking out loud instead of typing)",
+      "free": "For everyone in Gemini Live in the Gemini app and Search Live (rolling out), and on Google's new smart glasses (US and Korea first). Developers get it in preview in Antigravity, Google AI Studio and the Gemini Live API; the page does not list prices",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "company": "Google",
+      "model": "Gemini 4 Live Translate",
+      "released": "2026-12-02",
+      "goodFor": "Live speech translation across more than 70 languages",
+      "free": "Yes: globally in the Google Translate app on Android and iOS (works with any headphones). In Google Meet only for eligible Google AI subscribers and Workspace customers. Developers via the Gemini Live API and Google AI Studio; the page does not list prices",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
     {
       "company": "Amazon",
       "model": "Amazon Ergo",
