@@ -1,40 +1,33 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "items": [
     {
-      "date": "2026-12-01",
-      "title": "Amazon releases Ergo, a free-to-download AI model",
-      "summary": "Amazon introduced Ergo, an AI model built for coding and for agents that carry out multi-step work. Amazon released it as open weights, which means anyone can download it and run it on their own computer or servers; the licence is free of charge and allows commercial use if you follow Amazon's acceptable use policy. On Amazon Bedrock it costs $1 per million input tokens and $3 per million output tokens, and Amazon says it works with coding tools such as Claude Code, Codex, OpenCode and Kiro.",
-      "whyItMatters": "Another big tech company now gives away a capable model for free download, so there are more low-cost choices behind the AI apps you use. It is aimed at developers, not a chat app you can open today.",
-      "source": "https://www.aboutamazon.com/amazon-ergo"
+      "date": "2026-12-08",
+      "title": "Google's new Nano Banana 3 image tool lets you edit one part of a picture",
+      "summary": "Google released Nano Banana 3, its newest AI image model. You can tap, doodle on or describe one object in a picture and change just that object while the rest stays the same. It can also split an image into layers, make transparent backgrounds and keep characters looking the same across several edits. Google says it is rolling out globally, and anyone can try it in the Gemini app, Google Search and Gemini Notebook; some extras, such as using it inside Google Docs, Slides and Drive, are for paid Google AI Pro and Ultra subscribers.",
+      "whyItMatters": "Fixing one thing in a photo used to need editing skills. Now you can ask for it in plain words, free in the Gemini app, which makes it an easy first thing to try.",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     },
     {
-      "date": "2026-12-01",
-      "title": "Android's December update brings Gemini to Android Auto and a video maker to Google Photos",
-      "summary": "Google's December Android Drop adds seven features. With Gemini on Android Auto you can ask by voice to check your inbox, summarise long emails and move calendar events while you drive, in countries where Android Auto and Gemini are supported. Google Photos gets a video maker, available globally: describe the video you want, pick your clips and a template, and it edits them together in time with the music.",
-      "whyItMatters": "These are everyday AI features already on many phones, with nothing new to install. The Photos video maker is a simple, free way to see what AI can do for you.",
-      "source": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/"
+      "date": "2026-12-07",
+      "title": "Meta's Muse AI assistant is now available in Ireland and the rest of the EU",
+      "summary": "Meta launched Muse, its personal AI agent, in the EU. You tell it what you need, and it can make a plan, work through websites and connected apps, and build simple tools such as a family planner or a savings tracker. You can chat with it in its app or in WhatsApp. Meta says Muse asks before important actions like sending an email or buying something, cannot see your passwords or card details, and shows you everything it has done. It is for anyone aged 18 and over, on iOS, Android and muse.ai, and it is free for most uses, with paid plans for more usage.",
+      "whyItMatters": "Ireland is in the EU, so this is a new free AI assistant you can try here today, including inside WhatsApp, which many people already use. Check what each request will do before you approve it.",
+      "source": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
     },
     {
-      "date": "2026-12-01",
-      "title": "ChatGPT can now find live events and cinema showtimes (US)",
-      "summary": "OpenAI added live event search to ChatGPT on 30 November: ask about concerts, sports, comedy or theatre in a city or venue, then follow a link to buy tickets on the ticket seller's website. On 1 December it added movie and showtime search, with tickets bought on Fandango. Both are rolling out gradually in the United States only, and ChatGPT does not buy tickets or reserve seats itself.",
-      "whyItMatters": "It shows chat assistants turning into planning tools for nights out. These features are US-only for now, so do not expect them in Ireland yet.",
-      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      "date": "2026-12-02",
+      "title": "ChatGPT's 'dots' assistants come to Plus users in Europe, including Ireland",
+      "summary": "OpenAI is bringing dots to ChatGPT Plus worldwide and to more plans in the European Economic Area (EEA), the UK and Switzerland. A dot is a personal assistant inside ChatGPT that keeps working between chats: for example, spotting a rise in a bill and looking for a better deal, or flagging a clash in your calendar. OpenAI says your dot asks for your approval before steps like starting a refund request or sending an email. Dots are on paid plans (Plus, Pro, Business), not the free plan. The ChatGPT Wallet feature for buying things is US-only.",
+      "whyItMatters": "Ireland is in the EEA, so Plus subscribers here can now try an assistant that helps with everyday admin. If you only use the free version of ChatGPT, this does not change anything for you yet.",
+      "source": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
     },
     {
-      "date": "2026-11-30",
-      "title": "Google adds a setting to stop your Search history training its AI",
-      "summary": "Google is adding a new setting to Search Services History. You can keep your history switched on but opt out of having your future activity in Google Search, Maps and Shopping used to train Google's generative AI models. Google says the setting is rolling out globally over the coming months, and you manage it from your Search Services History page.",
-      "whyItMatters": "You get more say over how your searches are used, without losing your history. When it reaches your account, it is worth a two-minute check of your settings.",
-      "source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "OpenAI calls for limits on how smart AI should get",
-      "summary": "In a post signed by Sam Altman and Greg Brockman, OpenAI said people must stay in control of the future. It proposed that there should be evolving limits on how far superintelligent AI can exceed people, and that moving past each capability level should require showing that enough safeguards are in place. OpenAI said it paused training of its most capable models in September to do safety work, and that it will publish a measure of its progress over time.",
-      "whyItMatters": "It is a proposal, not a law or a product change, but it shows the big labs are now debating in public how far AI should go and who decides.",
-      "source": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      "date": "2026-12-02",
+      "title": "Google Translate's live speech translation gets faster",
+      "summary": "Google announced Gemini 4 Live and Gemini 4 Live Translate, new AI models for talking out loud and translating speech. In the Google Translate app on Android and iPhone, worldwide, you can pair any headphones and hear speech translated live across more than 70 languages, in nearly half the time it took before. Gemini 4 Live also powers voice chats in Gemini Live in the Gemini app. Google's new smart glasses with these features launch first in the US and Korea.",
+      "whyItMatters": "Live translation through the free Translate app and your own headphones is useful on holidays or when talking to someone who speaks another language. The glasses are not on sale in Ireland yet.",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     }
   ]
 }
