@@ -248,6 +248,12 @@ def md_page():
         L += [f"{i}. {s}" for i, s in enumerate(a["steps"], 1)]
         L += ["", f"Free-plan limits: {a['freeLimitsSource']}", ""]
     L += ["## How do I get the weekly AI Start Here email?", "", "A free email every Monday: one practical AI task to try, plus what changed that week. Subscribe: https://aistarthere-newsletter.beehiiv.com/", "", f"Free starter guide: [Your first 5 things to try with AI]({BASE}starter-guide/) ([PDF]({BASE}starter-guide/ai-start-here-starter-guide.pdf))", ""]
+    L += ["## Built by our founder: Vaultin Filer (not a paid ad)", "",
+          "Our founder used AI tools to build and launch a real Android app, Vaultin Filer – Your Files Sorted, now live on Google Play.", "",
+          "It's a personal vault for everyday household paperwork — receipts, warranties, insurance policies, manuals, and family documents — with on-device text recognition, automatic renewal reminders, tap-to-dial car insurance breakdown and claims numbers, and no ads or analytics. (Android only for now; iPhone planned.)", "",
+          "- **Try it free on Google Play:** [Vaultin Filer on Google Play](https://play.google.com/store/apps/details?id=com.sortedfiler.app)",
+          "- **Website:** [getvaultin.com](https://getvaultin.com) | **40-second walkthrough:** [watch on YouTube](https://www.youtube.com/watch?v=o8ggKs2FtQA)",
+          "- **Reader perk:** enter `LAUNCH50` in **Settings → Promo code** to expand the Free plan to 50 items, up to 50 MB per file, and 100 MB total storage (valid until 31 March 2027). Optional paid plans start from €1/month or €10/year.", ""]
     return "\n".join(L)
 
 def llms_txt():
