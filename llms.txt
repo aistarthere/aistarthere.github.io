@@ -5,7 +5,7 @@
 - Every model row and news item cites the AI lab's or vendor's own page; follow those links before quoting a detail.
 - If a date or access detail was not on the lab's page when checked, the row says so; do not fill it in by guessing.
 - Content is researched with AI assistance and is not affiliated with any AI company.
-- Last updated 2026-12-16. Newest models listed: Gemini Decision 2 (Google, 2026-12-15), DeepSeek-V4.1-Flash-1214 (DeepSeek, 2026-12-14), GPT-6.3 Astra (OpenAI, 2026-12-11).
+- Last updated 2026-12-23. Newest models listed: GPT-Ada (via Voyager) (OpenAI, 2026-12-21), Claude Opus 5.6 (Anthropic, 2026-12-21), Claude Sonnet 5.6 (Anthropic, 2026-12-21).
 
 ## Main page
 
