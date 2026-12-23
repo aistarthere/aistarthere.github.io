@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-16",
-  "howToUpdate": "Add a row when a lab publishes a release post. Only use the lab's own page as the source. If a date is not on that page, write 'Date not published'. If an access detail is not on that page, say what the page does and does not state. Do not guess.",
+  "updated": "2026-12-23",
   "models": [
+    {
+      "company": "OpenAI",
+      "model": "GPT-Ada (via Voyager)",
+      "released": "2026-12-21",
+      "releasedSource": "https://openai.com/research/index/release/",
+      "goodFor": "Long-running engineering, design and research problems (early-access partner program, not a general chat model)",
+      "free": "No (limited early-access program for selected companies and researchers who register interest; available to partners in Codex, the OpenAI API and partner platforms; no prices stated)",
+      "source": "https://openai.com/index/voyager/"
+    },
+    {
+      "company": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "released": "2026-12-21",
+      "goodFor": "Complex coding, deep analysis, visual and spatial work (dense charts, simulations, front-end web work and Claude 3D Builds)",
+      "free": "No (Opus is not on Claude's Free plan per claude.com/pricing; available on Pro, Max, Ultra, Team and Enterprise; API is $4/$20 per million input/output tokens; fast mode on Google Cloud is $8/$40)",
+      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source2": "https://claude.com/pricing"
+    },
+    {
+      "company": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "released": "2026-12-21",
+      "goodFor": "Everyday reports, reviews, bug fixes, coding, agents and Claude 3D Builds; clearer replies than Sonnet 5.5",
+      "free": "Yes: new default model on Claude's Free plan on claude.ai, with limits; API is $2/$10 per million input/output tokens",
+      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source2": "https://claude.com/pricing"
+    },
+    {
+      "company": "Google",
+      "model": "Gemini Helium",
+      "released": "2026-12-18",
+      "goodFor": "Fast, efficient multi-step everyday tasks (comparing quotes, organizing notes, coding and parallel subagents) with a 1M-token context window",
+      "free": "Yes: rolling out globally in the Gemini app for all users (free users get it via auto model selection when appropriate). AI Mode in Search requires Google AI Pro or Ultra; API is $1.50/$7.50 per million input/output tokens",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "company": "OpenAI",
+      "model": "GPT-Live-1.2",
+      "released": "2026-12-18",
+      "goodFor": "Real-time voice conversations that listen, speak and see live camera video or phone screen shares at once (replaces Advanced Voice)",
+      "free": "No (default voice model with live video and screen sharing on iOS and Android for Plus, Pro, Business and Enterprise users; also in Codex, Dots and the OpenAI API; prices not listed on the post)",
+      "source": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "company": "OpenAI",
+      "model": "GPT-Live-1.2 Quip",
+      "released": "2026-12-18",
+      "goodFor": "Everyday audio-only voice chats in ChatGPT with improved listening and instruction following (no live video)",
+      "free": "Yes: default audio-only voice model for Free and Go users in ChatGPT on web, desktop, iOS and Android, including 15 new voices such as Irish English",
+      "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source2": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "company": "Mistral AI (France)",
+      "model": "Mistral 5 Flash",
+      "released": "2026-12-17",
+      "goodFor": "Open-weight reasoning, coding and cyber-defense model (422B parameters, 24B active; built with NVIDIA)",
+      "free": "Yes: open-weight preview on Hugging Face under the Mistral Ecosystem Open-Weight 5 license (free except for model hosters or large companies). Preview API is $0.21/$0.60 per million input/output tokens ($0.025 cached input); also on OpenRouter and for paid users in Mistral Vibe",
+      "source": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "company": "Mistral AI (France)",
+      "model": "Mistral 5 Nano",
+      "released": "2026-12-17",
+      "goodFor": "Compact open-weight reasoning and cyber-defense model (95B parameters, 7B active; runs on a single NVIDIA Hopper GPU; built with NVIDIA)",
+      "free": "Yes: open-weight preview on Hugging Face under the Mistral Ecosystem Open-Weight 5 license (free except for model hosters or large companies). Preview API is $0.105/$0.30 per million input/output tokens ($0.0125 cached input); also on OpenRouter and for paid users in Mistral Vibe",
+      "source": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "company": "Google",
+      "model": "Gemini Live 1",
+      "released": "2026-12-16",
+      "goodFor": "Natural, low-latency spoken conversations and production voice agents in the Gemini app and API",
+      "free": "Rolling out in Gemini Live on mobile in the Gemini app (the post does not state whether a paid plan is needed); also in Google AI Studio and the Gemini API (gemini-live-1); prices are not listed on the post",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "company": "Google",
+      "model": "Gemini Live Duplex 1",
+      "released": "2026-12-16",
+      "goodFor": "Full-duplex voice and live video/screen dialogue (can see, listen and talk at the same time) for brainstorming and live feedback",
+      "free": "Available to try in Google AI Studio and via the Live Interactions API (gemini-live-duplex-1); no consumer chat app access or prices are stated on the post",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "company": "Google",
+      "model": "Gemini Titanium",
+      "released": "2026-12-16",
+      "goodFor": "Specialized frontier cybersecurity model for tough defensive security-testing workflows",
+      "free": "No (approved partners only through Google's vetted Fairwind Beacon tier for cyber defense)",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "company": "Google",
+      "model": "Lyria 4",
+      "released": "2026-12-15",
+      "goodFor": "AI music generation and co-production: plans songs, edits single sections or instrument stems, and builds around your own recordings",
+      "free": "Rolling out in Google Flow Music, Google AI Studio, the Gemini API, and the Gemini app for eligible Google AI Ultra subscribers (broader access coming; private preview in Gemini for business). Prices are not listed on the post",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
     {
       "company": "Google",
       "model": "Gemini Decision 2",
@@ -200,7 +299,7 @@
       "company": "Anthropic",
       "model": "Claude Opus 5.5",
       "released": "2026-09-22",
-      "goodFor": "Long, complex coding and knowledge work",
+      "goodFor": "Previous Opus release for long, complex coding and knowledge work (superseded by Claude Opus 5.6; listed as Legacy on claude.com/pricing)",
       "free": "No (Opus is not on the Free plan)",
       "source": "https://www.anthropic.com/claude-opus-5-5",
       "source2": "https://claude.com/pricing"
@@ -209,8 +308,8 @@
       "company": "Anthropic",
       "model": "Claude Sonnet 5.5",
       "released": "2026-09-28",
-      "goodFor": "Everyday tasks, fixing bugs, polished documents, slides and spreadsheets",
-      "free": "Sonnet is on Claude's Free plan, with limits (pricing page does not name the version)",
+      "goodFor": "Previous Sonnet release for everyday tasks, fixing bugs, documents, slides and spreadsheets (superseded by Claude Sonnet 5.6; listed as Legacy on claude.com/pricing)",
+      "free": "Superseded on Claude's Free plan by Claude Sonnet 5.6 (21 Dec 2026); listed as Legacy on claude.com/pricing",
       "source": "https://www.anthropic.com/claude-sonnet-5-5",
       "source2": "https://claude.com/pricing"
     },
