@@ -1,40 +1,35 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "items": [
     {
-      "date": "2026-12-21",
-      "title": "Claude upgrades its Free plan to Sonnet 5.6 and launches Opus 5.6",
-      "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December. Sonnet 5.6 is now the default model on the Free plan at claude.ai, with Anthropic saying early testers found its everyday replies clearer and easier to read than Sonnet 5.5. Opus 5.6 stays on paid plans with stronger vision and spatial awareness. Both models add Claude 3D Builds, where you describe an object for Claude to build and refine as a 3D model. Eligible paid accounts created before 21 December at 10 a.m. PT also get up to double usage limits through 3 January (extra holiday guest passes exclude the EU and UK).",
-      "whyItMatters": "Anyone using Claude for free gets a smarter, easier-to-read default model at no cost. If you pay for Claude, check the extra holiday limit before 3 January.",
-      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      "date": "2026-12-29",
+      "title": "Anthropic removes a hidden fraud test from Claude Desktop and deletes the data",
+      "summary": "Anthropic said it has turned off a fraud-prevention test that ran in the Claude Desktop app from 15 to 27 December on fewer than 10% of Free, Pro, Max and Ultra accounts. The test collected device details such as hashed hardware IDs, processor and memory, antivirus and disk-encryption status, whether a VPN was in use, and time zone and country. Anthropic says it did not read chats, documents or anything you typed, that it is deleting the collected data, and that the test never ran on Team, Enterprise or API accounts. The Guardian reported that independent researchers found the tool before Anthropic switched it off.",
+      "whyItMatters": "If you use the Claude Desktop app, let it update (or download the latest version from claude.ai/download) to remove the leftover code. It is a good reminder that desktop AI apps can see more of your computer than a browser tab can.",
+      "source": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source2": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
     },
     {
-      "date": "2026-12-21",
-      "title": "Meta's Muse Network lets your AI agent coordinate plans with friends and family",
-      "summary": "Meta introduced Muse Network and shared spaces on 21 December. You can connect your personal Muse agent with the Muses of people you trust — including directly inside WhatsApp — so they can compare calendars, adjust family logistics or trip plans, and relay updates over an encrypted channel. You choose who to connect with and what each connection can share, and you can watch and approve your Muse's conversations in real time. Shared spaces also let you collaborate with others on trip planners, shopping lists or event trackers.",
-      "whyItMatters": "Meta says Muse Network and shared spaces will be available everywhere Muse is (Muse rolled out to all 27 EU countries, including Ireland, for users aged 18+ in early December, per 9to5Mac). If you try it, keep tight control over which contacts and details your agent can share.",
-      "source": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      "date": "2026-12-29",
+      "title": "Google says an attacker copied code for two Gemini models over Christmas",
+      "summary": "Google said that on 24 and 25 December an attacker used a weakness involving an employee credential to get into a standalone cloud testing environment and copy code from versions of two Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says there are no signs of access to customer, user or training data, no model tampering, and no access to its unreleased models. Its products are running normally and it is working with law enforcement.",
+      "whyItMatters": "Google says your Gemini chats and account data were not touched, so you don't need to do anything. It shows that AI companies are now a major target for hackers.",
+      "source": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
-      "date": "2026-12-18",
-      "title": "Google launches Gemini Helium, a faster everyday model for all users",
-      "summary": "Google introduced Gemini Helium on 18 December, built for speed and efficiency on multi-step everyday tasks such as comparing insurance quotes, organizing messy meeting notes and writing code. Google says Helium uses over 40% fewer output tokens than Gemini Hydrogen and performs better against indirect prompt-injection attacks. It is rolling out globally in the Gemini app for all users (free users get it via auto model selection when appropriate), in AI Mode in Google Search for Google AI Pro and Ultra subscribers, and in Google AI Studio and the Gemini API.",
-      "whyItMatters": "Free Gemini users get a quicker, more reliable model automatically chosen for tougher everyday tasks, with no settings to change.",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      "date": "2026-12-24",
+      "title": "Mistral warns some Vibe users that their workspaces were accessed in November",
+      "summary": "Mistral AI started telling affected customers on 24 December that an intruder got into a limited number of the temporary cloud workspaces (sandboxes) behind its Vibe coding and productivity tools on 3 and 4 November. Depending on how people used Vibe, exposed data may include source code, uploaded files and session histories. Mistral says it contained the access within hours and that data sent to Vibe after 4 November was not exposed. It has advised affected users to replace any passwords, keys or other secrets stored there.",
+      "whyItMatters": "Only paste passwords or private keys into AI tools when you really have to. If you did, and the company reports a breach, change them straight away.",
+      "source": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
     },
     {
-      "date": "2026-12-18",
-      "title": "ChatGPT Voice gets GPT-Live-1.2, an Irish English voice and live camera sharing on paid plans",
-      "summary": "OpenAI rolled out GPT-Live-1.2 on 18 December, a voice model that can listen, speak and see live video at the same time (replacing Advanced Voice, which OpenAI retired earlier this month). Free and Go users get GPT-Live-1.2 Quip as their default voice model for audio-only chats, with better listening and instruction following. OpenAI also added 15 new voices across ChatGPT, including Irish English alongside UK, Australian and Indian English. Plus, Pro, Business and Enterprise users also get live video and phone screen sharing on iOS and Android, so you can point your camera at a task or share a form on screen while talking through it.",
-      "whyItMatters": "Even on ChatGPT's free plan, voice chat gets an upgrade and a new Irish English voice. OpenAI's announcement does not list an EEA exclusion, though live camera and screen sharing require a paid plan.",
-      "source": "https://openai.com/index/introducing-gpt-live-1-2/"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Mistral releases Mistral 5 Nano and Flash, open-weight European models",
-      "summary": "French lab Mistral AI unveiled previews of Mistral 5 Nano (95B parameters, 7B active) and Mistral 5 Flash (422B parameters, 24B active) on 17 December, developed with NVIDIA. Both are open-weight models released under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license), meaning they are free to download from Hugging Face and use unless you are a model hoster or large company. Mistral highlights strong cyber-defense performance and high refusal rates for malicious tasks; previews are also live on Mistral's API and OpenRouter.",
-      "whyItMatters": "Most beginners will not download open-weight models themselves, but strong European-built models give developers and businesses a lower-cost, non-US alternative that can run on their own hardware.",
-      "source": "https://mistral.ai/news/mistral-5/"
+      "date": "2026-12-30",
+      "title": "Alibaba releases Qwen-Image-3.5 for making and editing pictures",
+      "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a model that creates pictures from text and edits existing ones. Alibaba says it can combine up to 10 reference images in one request, stays consistent through more than 100 rounds of edits, makes images with transparent backgrounds, and writes text in dozens of languages. On Alibaba's QwenCloud it costs $0.012 per 1K picture or $0.024 per 2K picture, plus $0.008 for each image you send in.",
+      "whyItMatters": "It is pay-per-picture through Alibaba's cloud for now, so it's aimed at developers rather than casual users. For free picture-making, stick with the image tools inside the chat apps you already use.",
+      "source": "https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1",
+      "source2": "https://cellcog.ai/blog/qwen-image-3-5/"
     }
   ]
 }

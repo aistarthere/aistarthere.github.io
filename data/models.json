@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "models": [
+    {
+      "company": "Alibaba (Qwen)",
+      "model": "Qwen-Image-3.5",
+      "released": "2026-12-30",
+      "releasedSource": "https://cellcog.ai/blog/qwen-image-3-5/",
+      "goodFor": "Making and editing pictures: up to 10 reference images, 100+ rounds of consistent edits, transparent backgrounds and text in dozens of languages",
+      "free": "No free access stated. Pay per image on QwenCloud: $0.012 (1K) or $0.024 (2K) per output image, plus $0.008 per input image",
+      "source": "https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1"
+    },
+    {
+      "company": "Tencent",
+      "model": "Hy4.1 flash",
+      "released": "2026-12-24",
+      "releasedSource": "https://tsnmedia.org/tencent-hy4-1-flash-open-weights/",
+      "goodFor": "Low-cost everyday knowledge work, front-end web pages and computer use (web navigation, form filling, file organizing); text and image input, 1M-token context",
+      "free": "Open weights on Hugging Face under the Tencent Hy License; computer use available in WorkBuddy. Priced the same as Hy4 flash on the API",
+      "source": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "company": "Moonshot AI",
+      "model": "Kimi K3.2 Flash",
+      "released": "2026-12-22",
+      "goodFor": "Fast, low-cost everyday work: document processing, information extraction, real-time assistants and browser tasks; 1M-token context with image and video input",
+      "free": "Available on Kimi.ai, the Kimi app, Kimi Work and Kimi Code (free tier not stated). API coming at $0.30/$1.20 per million input/output tokens; open weights promised in the coming weeks",
+      "source": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+      "company": "OpenAI",
+      "model": "GPT-6.2 Cyber",
+      "released": "2026-12-21",
+      "goodFor": "Specialist cybersecurity research: finding exploits and patching bugs, including in compiled software and firmware (not a general chat model)",
+      "free": "No (available only to select Daybreak Red security customers, including through Amazon Bedrock)",
+      "source": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+    },
     {
       "company": "OpenAI",
       "model": "GPT-Ada (via Voyager)",
@@ -230,7 +264,7 @@
       "company": "Tencent",
       "model": "Hy4 flash",
       "released": "2026-11-16",
-      "goodFor": "Low-cost everyday work: research, documents, slide decks, simple web pages and computer use",
+      "goodFor": "Previous low-cost Hy flash model (superseded by Hy4.1 flash, released 24 Dec 2026, at the same price): research, documents, slide decks, simple web pages and computer use",
       "free": "The free WorkBuddy offer and 50% API discount ran until 30 Nov 2026 and have ended; the page does not say what WorkBuddy costs now. Also in Yuanbao, WeCom, QQ, ima and Marvis. API on Tencent Cloud TokenHub about $0.07/$0.28 per million input/output tokens",
       "source": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/"
     },
