@@ -5,7 +5,7 @@
 - Every model row and news item cites the AI lab's or vendor's own page; follow those links before quoting a detail.
 - If a date or access detail was not on the lab's page when checked, the row says so; do not fill it in by guessing.
 - Content is researched with AI assistance and is not affiliated with any AI company.
-- Last updated 2026-12-23. Newest models listed: GPT-Ada (via Voyager) (OpenAI, 2026-12-21), Claude Opus 5.6 (Anthropic, 2026-12-21), Claude Sonnet 5.6 (Anthropic, 2026-12-21).
+- Last updated 2026-12-30. Newest models listed: Qwen-Image-3.5 (Alibaba (Qwen), 2026-12-30), Hy4.1 flash (Tencent, 2026-12-24), Kimi K3.2 Flash (Moonshot AI, 2026-12-22).
 
 ## Main page
 
